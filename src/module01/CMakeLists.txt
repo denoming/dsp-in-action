@@ -2,17 +2,15 @@ include(GNUInstallDirs)
 
 set(TARGET Module01)
 
-add_executable(${TARGET} "")
-add_executable(DSP::Module01 ALIAS ${TARGET})
+add_executable(Module01 "")
+add_executable(DSP::Module01 ALIAS Module01)
 
-set_target_properties(${TARGET}
-        PROPERTIES
-        OUTPUT_NAME module01
+set_target_properties(Module01
+    PROPERTIES OUTPUT_NAME module01
 )
 
-target_sources(${TARGET}
-        PRIVATE
-        module01.cpp
+target_sources(Module01
+    PRIVATE module01.cpp
 )
 
-target_compile_features(${TARGET} PRIVATE cxx_std_20)
+target_compile_features(Module01 PRIVATE cxx_std_20)
