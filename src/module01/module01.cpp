@@ -2,10 +2,10 @@
 
 #include <cmath>
 
-#define SIG_LEN 320
+#include <array>
 
 // Test input signal contains two components: 1000Hz + 15000 Hz
-static const double kInputSignal[SIG_LEN] = {
+static constexpr std::array<double, 320> kInputSignal = {
     +0.0000000000f, +0.5924659585f, -0.0947343455f, +0.1913417162f, +1.0000000000f, +0.4174197128f,
     +0.3535533906f, +1.2552931065f, +0.8660254038f, +0.4619397663f, +1.3194792169f, +1.1827865776f,
     +0.5000000000f, +1.1827865776f, +1.3194792169f, +0.4619397663f, +0.8660254038f, +1.2552931065f,
@@ -72,8 +72,8 @@ getSigStd(double sig_var);
 int
 main()
 {
-    const double mean = getSignalMean(&kInputSignal[0], SIG_LEN);
-    const double var = getSignaleVar(&kInputSignal[0], mean, SIG_LEN);
+    const double mean = getSignalMean(kInputSignal.data(), kInputSignal.size());
+    const double var = getSignaleVar(kInputSignal.data(), mean, kInputSignal.size());
     const double std = getSigStd(var);
     std::cout << "Mean = " << mean << std::endl;
     std::cout << "Var  = " << var << std::endl;
