@@ -10,3 +10,6 @@ endif()
 
 include(BuildType)
 include(BuildLocation)
+
+include(AddArmadillo)
+include(AddMatplot++)
