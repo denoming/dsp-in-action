@@ -12,4 +12,7 @@ include(BuildType)
 include(BuildLocation)
 
 include(AddArmadillo)
-include(AddMatplot++)
+include(AddOpenGL)
+include(AddGlfw3)
+include(AddImGui)
+include(AddImPlot)

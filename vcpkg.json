@@ -1,0 +1,20 @@
+{
+  "name": "dsp-in-action",
+  "version-semver": "1.0.0",
+  "license": "Apache-2.0",
+  "maintainers": [
+    "Denys Asauliak <denoming@gmail.com>"
+  ],
+  "supports": "linux and !windows",
+  "dependencies": [
+    {
+      "name": "imgui",
+      "features": [
+        "glfw-binding",
+        "opengl3-binding"
+      ]
+    },
+    "implot",
+    "glfw3"
+  ]
+}

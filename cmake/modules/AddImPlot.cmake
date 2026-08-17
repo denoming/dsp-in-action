@@ -1,0 +1,1 @@
+find_package(implot CONFIG REQUIRED)
