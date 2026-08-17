@@ -2,5 +2,5 @@
 
 #include "common/Types.hpp"
 
-Signal
+const Signal&
 get1kHzAnd5kHzSignal();

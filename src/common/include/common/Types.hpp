@@ -1,5 +1,5 @@
 #pragma once
 
-#include <span>
+#include <vector>
 
-using Signal = std::span<const double>;
+using Signal = std::vector<double>;
