@@ -36,8 +36,8 @@ getSignalStd(const double var)
 int
 main()
 {
-    const double mean = getSignalMean(get1kHzAnd5kHzSignal());
-    const double var = getSignalVar(get1kHzAnd5kHzSignal(), mean);
+    const double mean = getSignalMean(get1kHzAnd15kHzSignal());
+    const double var = getSignalVar(get1kHzAnd15kHzSignal(), mean);
     const double std = getSignalStd(var);
     std::cout << "Mean = " << mean << std::endl;
     std::cout << "Var  = " << var << std::endl;

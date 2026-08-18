@@ -11,6 +11,7 @@ endif()
 include(BuildType)
 include(BuildLocation)
 
+include(AddGslLite)
 include(AddArmadillo)
 include(AddOpenGL)
 include(AddGlfw3)
