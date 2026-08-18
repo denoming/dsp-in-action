@@ -8,6 +8,8 @@
 #include <span>
 #include <algorithm>
 
+namespace gsl = gsl_lite;
+
 static void
 convolve(const std::span<const double> signal,
          const std::span<double> result,
@@ -45,21 +47,21 @@ main()
             ImPlot::PlotLine("Signal",
                              t.data(),
                              std::data(signal),
-                             static_cast<int>(std::size(signal)));
+                             gsl::narrow<int>(std::size(signal)));
             ImPlot::EndPlot();
         }
         if (ImPlot::BeginPlot("Impulse Response Plot")) {
             ImPlot::PlotLine("Impulse Response",
                              t.data(),
                              std::data(response),
-                             static_cast<int>(std::size(response)));
+                             gsl::narrow<int>(std::size(response)));
             ImPlot::EndPlot();
         }
         if (ImPlot::BeginPlot("Result Plot")) {
             ImPlot::PlotLine("Result",
                              t.data(),
                              std::data(result),
-                             static_cast<int>(std::size(result)));
+                             gsl::narrow<int>(std::size(result)));
             ImPlot::EndPlot();
         }
         ImGui::End();
