@@ -16,10 +16,6 @@ target_sources(Module02
 target_link_libraries(Module02
     PRIVATE Common
             gsl::gsl-lite-v1
-            OpenGL::GL
-            glfw
-            imgui::imgui
-            implot::implot
 )
 
 target_compile_features(Module02 PRIVATE cxx_std_20)
