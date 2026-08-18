@@ -2,7 +2,7 @@
 
 #include <vector>
 
-Signal
+InputSignal
 get1kHzAnd15kHzSignal()
 {
     static const std::vector<double> kSignal = {
@@ -74,7 +74,7 @@ get1kHzAnd15kHzSignal()
     return kSignal;
 }
 
-Signal
+InputSignal
 getLowPassImpulseResponse()
 {
     static const std::vector<double> kSignal = {

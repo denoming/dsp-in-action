@@ -2,4 +2,6 @@
 
 #include <span>
 
-using Signal = std::span<const double>;
+using InputSignal = std::span<const double>;
+
+using OutputSignal = std::span<double>;

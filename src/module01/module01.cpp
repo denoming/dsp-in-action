@@ -8,14 +8,14 @@
 namespace {
 
 double
-getSignalMean(const Signal signal)
+getSignalMean(const InputSignal signal)
 {
     const double mean = std::accumulate(std::cbegin(signal), std::cend(signal), 0.0);
     return mean / static_cast<double>(signal.size());
 }
 
 double
-getSignalVar(const Signal signal, const double mean)
+getSignalVar(const InputSignal signal, const double mean)
 {
     double var{};
     for (const double value : signal) {
