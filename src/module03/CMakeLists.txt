@@ -11,7 +11,6 @@ target_sources(Module03
 
 target_link_libraries(Module03
     PRIVATE Common
-            gsl::gsl-lite-v1
 )
 
 target_compile_features(Module03 PRIVATE cxx_std_20)

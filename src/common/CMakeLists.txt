@@ -4,6 +4,8 @@ add_library(DSP::Common ALIAS Common)
 target_sources(Common
     PRIVATE src/Signals.cpp
             src/Plot.cpp
+            src/Utility.cpp
+            src/Fourier.cpp
 )
 
 target_include_directories(Common
@@ -13,8 +15,9 @@ target_include_directories(Common
 target_link_libraries(Common
     PRIVATE OpenGL::GL
             glfw
-    PUBLIC  imgui::imgui
-            implot::implot
+    PUBLIC gsl::gsl-lite-v1
+           imgui::imgui
+           implot::implot
 )
 
 target_compile_features(Common PRIVATE cxx_std_20)
