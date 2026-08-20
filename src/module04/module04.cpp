@@ -30,7 +30,7 @@ main()
     runPlotContext(
         [&]() {
             ImGui::NewFrame();
-            ImGui::Begin("Module 03");
+            ImGui::Begin("Module 04");
             if (ImPlot::BeginPlot("InputSignal Plot")) {
                 ImPlot::PlotLine("InputSignal",
                                  t.data(),
