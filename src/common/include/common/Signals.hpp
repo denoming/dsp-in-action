@@ -15,5 +15,8 @@ get1kHzAnd15kHzSignal();
 InputSignal
 getLowPassImpulseResponse();
 
+/**
+ * Electrocardiogram (ECG) signal
+ */
 InputSignal
 get640EcgSignal();
