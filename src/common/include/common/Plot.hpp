@@ -1,5 +1,8 @@
 #pragma once
 
+#include <imgui.h>
+#include <implot.h>
+
 #include <functional>
 
 using PlotCallback = std::function<void()>;

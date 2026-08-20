@@ -2,7 +2,6 @@
 #include "common/Signals.hpp"
 #include "common/Utility.hpp"
 
-#include <implot.h>
 #include <gsl-lite/gsl-lite.hpp>
 
 #include <span>
