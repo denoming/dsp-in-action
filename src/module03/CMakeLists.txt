@@ -1,5 +1,3 @@
-include(GNUInstallDirs)
-
 add_executable(Module03 "")
 add_executable(DSP::Module03 ALIAS Module03)
 
