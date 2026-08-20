@@ -14,3 +14,6 @@ get1kHzAnd15kHzSignal();
  */
 InputSignal
 getLowPassImpulseResponse();
+
+InputSignal
+get640EcgSignal();
