@@ -60,6 +60,28 @@ idft(const InputSignal reX, const InputSignal imX, OutputSignal output)
 }
 
 void
+cdft(const InputSignal timeReX,
+     const InputSignal timeImX,
+     OutputSignal freqReX,
+     OutputSignal freqImX)
+{
+    const size_t N = timeReX.size();
+    for (gsl::index k = 0; k < gsl::narrow<gsl::index>(N); ++k) {
+        double reAcc{};
+        double imAcc{};
+        for (gsl::index n = 0; n < gsl::narrow<gsl::index>(N); ++n) {
+            const double angle = PI2X * static_cast<double>(k * n) / static_cast<double>(N);
+            const double SR = std::cos(angle);
+            const double SI = std::sin(angle);
+            reAcc += timeReX[n] * SR + timeImX[n] * SI;
+            imAcc += timeImX[n] * SR - timeReX[n] * SI;
+        }
+        freqReX[k] = reAcc;
+        freqImX[k] = imAcc;
+    }
+}
+
+void
 getMag(const InputSignal reX, const InputSignal imX, OutputSignal output)
 {
     gsl_Assert(reX.size() == imX.size());

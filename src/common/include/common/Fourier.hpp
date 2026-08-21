@@ -21,6 +21,16 @@ void
 idft(InputSignal reX, InputSignal imX, OutputSignal output);
 
 /**
+ * Calculates the complex discrete Fourier transform of a signal
+ * @param timeReX Real part of the signal
+ * @param timeImX Imaginary part of the signal
+ * @param freqReX Real part of the frequency domain signal
+ * @param freqImX Imaginary part of the frequency domain signal
+ */
+void
+cdft(InputSignal timeReX, InputSignal timeImX, OutputSignal freqReX, OutputSignal freqImX);
+
+/**
  * Calculates the magnitude of a signal given real and imaginary parts
  * @param reX Real part of the signal
  * @param imX Imaginary part of the signal
